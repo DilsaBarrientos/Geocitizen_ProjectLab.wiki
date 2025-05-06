@@ -5,7 +5,7 @@ People of group is:
 * Santiago Martinez 
 * Mauricio Salazar
 
-Course is ProjetLab Devops Colombia 2025
+The Course is ProjetLab Devops Colombia 2025
 
 
 
