@@ -2,7 +2,7 @@ Welcome to the Geocitizen_ProjectLab wiki!
 
 People of group is:
 
-* Dilsa Barriento
+* Dilsa Barrientos
 * Santiago Martinez
 * Mauricio Salazar
 
