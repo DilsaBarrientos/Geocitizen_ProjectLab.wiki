@@ -15,12 +15,11 @@ Please see below  the list pages this wiki:
 
 1. Dependences Important
 2. Installing and configuration of dependences
-3. Configuration of BD 
-4. Configuration of the project 
-5. Construction of file .WAR
-6. Deployment this Project "Geocitizen"
-7. Problems and resolved
-8. Conclusions
+3. Configuration of the project 
+4. Construction of file .WAR
+5. Deployment this Project "Geocitizen"
+6. Problems and resolved
+7. Conclusions
 
 
 
