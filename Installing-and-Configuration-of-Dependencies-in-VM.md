@@ -7,11 +7,11 @@ This section is divided into in:
 
 1.1 clone repositorio [Geocitizen_ProjectLab](https://github.com/DilsaBarrientos/Geocitizen_ProjectLab) 
 
-2. Second installing Java JDK 11 in VM, please see below in new terminal use the below command:
+2. Second installing Java JDK 8 in VM, please see below in new terminal use the below command:
 
 `sudo apt update`
 
-`sudo apt install openjdk-11-jdk`
+`sudo apt install openjdk-8-jdk`
 
 `java -version`
 
