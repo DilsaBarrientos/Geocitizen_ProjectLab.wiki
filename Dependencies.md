@@ -6,7 +6,7 @@ This Software of Geocitizen Projectlab Devops 2025 requires the below:
 * Apache Maven 3.6.4
 * PostSQL and PGAdming 4
 * Tomcat 9x
-* Phyton 4
+* Python 4
 
 Note important Files of editing:
 
