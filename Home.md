@@ -9,7 +9,7 @@ The Course is ProjetLab Devops Colombia 2025
 
 Introduction
 
-This wiki documents the process the run of application "Geocitizen_ProjectLab" in a VM Linux. We group implement Tomcat9 servidor and PostgreSQL how BD. This Prtoject is addressed to understand the configuration, problem's resolved and have update documents for future implementation or deployments.
+This wiki documents the process the run of application "Geocitizen_ProjectLab" in a VM Linux. We group implement Tomcat9 servidor and PostgreSQL how BD. This Project is addressed to understand the configuration, problem's resolved and have update documents for future implementation or deployments.
 
 Please see below  the list pages this wiki:
 
