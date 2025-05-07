@@ -17,10 +17,9 @@ Please see below  the list pages this wiki:
 1. Dependences Important
 2. Installing and configuration of dependences
 3. Configuration of the project 
-4. Construction of file .WAR
-5. Deployment this Project "Geocitizen"
-6. Problems and resolved
-7. Conclusions
+4. Deployment this Project "Geocitizen"
+5. Problems and resolved
+6. Conclusions
 
 
 
