@@ -19,7 +19,7 @@ Please see below  the list pages this wiki:
 3. Configuration of the project 
 4. Deployment this Project "Geocitizen"
 5. Problems and resolved
-6. Conclusions
+
 
 
 
