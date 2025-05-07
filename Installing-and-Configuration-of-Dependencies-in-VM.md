@@ -4,6 +4,9 @@ Welcome to Installing
 This section is divided into in:
 
 1. First Installing VM of linux It is recommended to install the virtual machine VirtualBox, M Player or the one you prefer. 
+
+1.1 clone repositorio [Geocitizen_ProjectLab](https://github.com/DilsaBarrientos/Geocitizen_ProjectLab) 
+
 2. Second installing Java JDK 11 in VM, please see below in new terminal use the below command:
 
 `sudo apt update`
