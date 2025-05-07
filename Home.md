@@ -18,7 +18,8 @@ Please see below  the list pages this wiki:
 2. Installing and configuration of dependences
 3. Configuration of the project 
 4. Deployment this Project "Geocitizen"
-5. Problems and resolved
+5. Created bash script
+6. Problems and resolved
 
 
 
