@@ -13,7 +13,7 @@ This wiki documents the process the run of application "Geocitizen_ProjectLab" i
 
 Please see below  the list pages this wiki:
 
-1. Dependences Importants
+1. Dependences Important
 2. Installing and configuration of dependences
 3. Configuration of BD 
 4. Configuration of the project 
